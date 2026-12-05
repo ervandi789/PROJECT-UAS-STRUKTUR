@@ -1,0 +1,16 @@
+﻿kasus,jumlah_data,struktur,insert_total_ms_median,insert_us_per_data,search_us_per_operasi,delete_us_per_operasi,tinggi_bst,ulangan,jumlah_probe_search
+acak,100,Array,0.0146,0.146,3.952,7.0,,5,100
+acak,100,Linked List,0.0176,0.176,3.67,4.1,,5,100
+acak,100,BST,0.0955,0.955,0.644,1.5,12,5,100
+acak,100,Hash Table,0.3275,3.275,0.949,2.1,,5,100
+acak,1000,Array,0.117,0.117,36.4913,56.2,,5,300
+acak,1000,Linked List,0.1768,0.1768,35.8577,39.0,,5,300
+acak,1000,BST,1.4665,1.4665,0.994,1.5,25,5,300
+acak,1000,Hash Table,5.4196,5.4196,1.6403,4.4,,5,300
+acak,10000,Array,1.6462,0.1646,342.656,561.8,,5,300
+acak,10000,Linked List,2.5805,0.2581,437.2367,357.4,,5,300
+acak,10000,BST,24.695,2.4695,1.503,4.7,31,5,300
+acak,10000,Hash Table,34.9035,3.4903,1.6937,4.9,,5,300
+BST_terurut_terburuk,100,BST,0.4851,4.851,8.1,9.5,100,5,1
+BST_terurut_terburuk,500,BST,10.0627,20.1254,29.1,33.6,500,5,1
+BST_terurut_terburuk,1000,BST,40.5388,40.5388,164.3,82.7,1000,5,1
