@@ -1,0 +1,65 @@
+DEMONSTRASI SISTEM MANAJEMEN PELAYANAN KESEHATAN KLINIK
+Data simulasi
+
+[1] GRAPH RUANG PELAYANAN
+Rute terpendek Pendaftaran -> Farmasi: R001 -> R002 -> R004
+Ruang yang dapat dicapai dari R001: R002, R003, R004
+BFS: R001 -> R002 -> R003 -> R004
+DFS: R001 -> R002 -> R004 -> R003
+
+[2] QUEUE DAN PEMBATALAN ANTREAN
+Antrean awal (prioritas sama, FIFO): P001 -> P002
+Setelah hasil triase P002 menjadi DARURAT: P002[DARURAT] -> P001[REGULER]
+Setelah Undo perubahan prioritas: P001[REGULER] -> P002[REGULER]
+Setelah P002 membatalkan antrean: P001
+Setelah Undo pembatalan: P001 -> P002
+
+[3] PEMERIKSAAN DAN STATUS
+Budi Santoso diperiksa oleh dr Ani Putri; ID pemeriksaan E001.
+Status setelah diedit: Batal
+Status setelah Undo: Selesai
+Riwayat pemeriksaan P001:
+ - E001 | 2026-12-05 | Dokter D001 | Demam | Selesai
+
+[4] SIMPAN DAN MUAT DATA JSON
+Data tersimpan dan dimuat kembali: {'patients': 2, 'doctors': 1, 'rooms': 4, 'queue': 1}
+Rute setelah pemuatan: R001 -> R002 -> R004
+Status Undo setelah pemuatan: kosong
+
+[5] RINGKASAN STRUKTUR DATA
+Array pasien: 2 data
+Linked List riwayat P001: 1 catatan
+Stack aksi: 13 aksi
+Queue tersisa: 1 tiket
+BST pasien: 2 node, tinggi 2
+Hash Table dokter: 1 data
+Graph ruang: 4 simpul
+
+[6] BST PASIEN (data uji: P005, P003, P008, P001, P004, P007, P009)
+Cari P004: P004 | Dewi Utami | 52 th | Jl. Simulasi No. 4 | 081200000004
+Preorder  : P005, P003, P001, P004, P008, P007, P009
+Inorder   : P001, P003, P004, P005, P007, P008, P009
+Postorder : P001, P004, P003, P007, P009, P008, P005
+Tinggi BST: 3 level
+Bentuk BST (cabang kanan di atas):
+  │       ┌── P009
+  │   ┌── P008
+  │   │   └── P007
+  └── P005
+      │   ┌── P004
+      └── P003
+          └── P001
+Setelah hapus P003 (dua anak), inorder: P001, P004, P005, P007, P008, P009
+Setelah hapus P003, preorder: P005, P004, P001, P008, P007, P009
+
+[7] HASH TABLE DOKTER (data uji: D001, D002, D012)
+Kapasitas 8, data 3, load factor 0.375, collision 2
+hash(D001) = 5
+hash(D002) = 6
+hash(D012) = 5
+Slot terisi: 5:D001, 6:D002, 7:D012
+-> D012 berindeks awal sama dengan D001, sehingga linear probing menaruhnya di slot kosong berikutnya.
+Cari D012: D012 | dr. Citra Lestari | Gigi
+Resizing: kapasitas 8 -> 16 setelah 10 data, load factor 0.625 (batas 0.70)
+
+Demonstrasi selesai.

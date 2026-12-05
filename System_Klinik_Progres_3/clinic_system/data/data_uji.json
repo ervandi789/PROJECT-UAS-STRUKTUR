@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "ticket_counter": 3,
+  "exam_counter": 1,
+  "patients": [
+    {
+      "id": "P005",
+      "nama": "Dewi Ananda",
+      "umur": 34,
+      "alamat": "Jl. Simulasi No. 5",
+      "kontak": "081200000005",
+      "examinations": []
+    },
+    {
+      "id": "P003",
+      "nama": "Citra Lestari",
+      "umur": 28,
+      "alamat": "Jl. Simulasi No. 3",
+      "kontak": "081200000003",
+      "examinations": []
+    },
+    {
+      "id": "P008",
+      "nama": "Hana Wijaya",
+      "umur": 45,
+      "alamat": "Jl. Simulasi No. 8",
+      "kontak": "081200000008",
+      "examinations": []
+    },
+    {
+      "id": "P001",
+      "nama": "Andi Pratama",
+      "umur": 9,
+      "alamat": "Jl. Simulasi No. 1",
+      "kontak": "081200000001",
+      "examinations": []
+    },
+    {
+      "id": "P004",
+      "nama": "Dewi Utami",
+      "umur": 52,
+      "alamat": "Jl. Simulasi No. 4",
+      "kontak": "081200000004",
+      "examinations": [
+        {
+          "id": "E001",
+          "id_dokter": "D001",
+          "tanggal": "2026-12-05",
+          "keluhan": "Nyeri dada",
+          "status": "Selesai"
+        }
+      ]
+    },
+    {
+      "id": "P007",
+      "nama": "Galih Saputra",
+      "umur": 19,
+      "alamat": "Jl. Simulasi No. 7",
+      "kontak": "081200000007",
+      "examinations": []
+    },
+    {
+      "id": "P009",
+      "nama": "Irfan Nugroho",
+      "umur": 67,
+      "alamat": "Jl. Simulasi No. 9",
+      "kontak": "081200000009",
+      "examinations": []
+    }
+  ],
+  "doctors": [
+    {
+      "id": "D001",
+      "nama": "dr. Ani Putri",
+      "spesialisasi": "Umum"
+    },
+    {
+      "id": "D002",
+      "nama": "dr. Budi Hartono",
+      "spesialisasi": "Anak"
+    },
+    {
+      "id": "D012",
+      "nama": "dr. Citra Lestari",
+      "spesialisasi": "Gigi"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "R001",
+      "nama": "Pendaftaran"
+    },
+    {
+      "id": "R002",
+      "nama": "Pemeriksaan Umum"
+    },
+    {
+      "id": "R003",
+      "nama": "Laboratorium"
+    },
+    {
+      "id": "R004",
+      "nama": "Farmasi"
+    }
+  ],
+  "edges": [
+    [
+      "R001",
+      "R002"
+    ],
+    [
+      "R001",
+      "R003"
+    ],
+    [
+      "R002",
+      "R004"
+    ]
+  ],
+  "queue": [
+    {
+      "nomor": 1,
+      "id_pasien": "P001",
+      "keluhan": "Demam",
+      "prioritas": "REGULER"
+    },
+    {
+      "nomor": 3,
+      "id_pasien": "P007",
+      "keluhan": "Batuk pilek",
+      "prioritas": "REGULER"
+    }
+  ]
+}
